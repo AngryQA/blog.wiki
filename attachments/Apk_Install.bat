@@ -1,0 +1,1 @@
+for %%i in (*.apk) do C:\adt\sdk\platform-tools\adb install "%%i"
